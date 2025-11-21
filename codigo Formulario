@@ -1,0 +1,44 @@
+using System;
+using System.Collections.Generic;
+using System.Linq;
+using System.Text;
+using System.Threading.Tasks;
+
+namespace A1Expediente
+{
+    internal class Program
+    {
+        static void Main(string[] args)
+        {
+            //declarando variables
+            string nombre;
+            string edad;
+            string fechaNac;
+            string carrera;
+            string tope;
+
+            Console.WriteLine("Bienvenidos UMI/Universidad Coppel");
+            Console.WriteLine("\nIngresa Los Datos correspondientes:");
+            
+            Console.WriteLine("\nNombre Completo:");
+            nombre = Console.ReadLine();
+            Console.WriteLine("\nEdad:");
+            edad = Console.ReadLine();
+            Console.WriteLine("\nFecha de Nacimiento (DD/MM/AAAA):");
+            fechaNac = Console.ReadLine();
+            Console.WriteLine("\nCarrera a la que pertences");
+            carrera = Console.ReadLine();
+
+            Console.WriteLine("\n GRACIAS " + nombre);
+            Console.WriteLine(" Bienvenid@ a la carrera de " +carrera);
+            Console.WriteLine("\n Nombre:"+nombre);
+            Console.WriteLine(" Edad:"+edad);
+            Console.WriteLine(" Fecha de nacimiento:"+fechaNac);
+            Console.WriteLine(" Carrera asignada:"+carrera);
+            Console.WriteLine("\n\n\n\n\n\n\n\n\n\n");
+            tope = Console.ReadLine();
+
+            
+        }
+    }
+}
